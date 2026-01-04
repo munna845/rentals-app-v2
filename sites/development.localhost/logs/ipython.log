@@ -1,0 +1,25 @@
+2026-01-03 11:54:08,326 INFO ipython === bench console session ===
+2026-01-03 11:54:08,328 INFO ipython frappe.db.exists("Ride Order", "RO-01-2026-09")
+frappe.db.get_value("Ride Order", "RO-01-2026-09", "amount")
+2026-01-03 11:54:08,332 INFO ipython === session end ===
+2026-01-03 12:02:23,936 INFO ipython === bench console session ===
+2026-01-03 12:02:23,938 INFO ipython # Ride Order এর নাম ধরে status দেখো
+frappe.db.get_value("Ride Order", "RO-01-2026-09", "status")
+2026-01-03 12:02:23,941 INFO ipython === session end ===
+2026-01-04 07:31:01,489 INFO ipython === bench console session ===
+2026-01-04 07:31:01,491 INFO ipython import frappe
+doc = frappe.get_doc("Ride Order", "RO-01-2026-17")
+doc.status
+2026-01-04 07:31:01,494 INFO ipython === session end ===
+2026-01-04 07:50:56,456 INFO ipython === bench console session ===
+2026-01-04 07:50:56,460 INFO ipython import frappe
+from rentals.rentals.doctype.ride_order.ride_order import confirm_payment_intent
+
+confirm_payment_intent(payment_intent_id="pi_test_123", ride_order="RO-01-2026-17")
+2026-01-04 07:50:56,465 INFO ipython 1 import frappe
+----> 2 from rentals.rentals.doctype.ride_order.ride_order import confirm_payment_intent
+      4 confirm_payment_intent(payment_intent_id="pi_test_123", ride_order="RO-01-2026-18")
+2026-01-04 07:50:56,468 INFO ipython doc = frappe.get_doc("Ride Order", "RO-01-2026-17")
+doc.rename("RO-01-2026-18")  # Requires frappe >= 14
+frappe.db.commit()
+2026-01-04 07:50:56,470 INFO ipython === session end ===
