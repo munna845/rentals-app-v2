@@ -1,0 +1,17 @@
+{
+  "db_name": "_",
+  "db_password": "",
+  "db_type": "mariadb",
+
+  "developer_mode": true,
+
+  "encryption_key": "",
+
+  "stripe_publishable_key": "",
+  "stripe_secret_key": "",
+  "stripe_webhook_secret": "",
+  "API_KEY": "",
+  "user_type_doctype_limit": {
+    "employee_self_service": 40
+  }
+}
