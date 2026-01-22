@@ -1,0 +1,14 @@
+# Ignore environment secrets
+.env
+site_config.json
+
+# Ignore logs and temp files
+logs/
+*.log
+*.pyc
+__pycache__
+*.egg-info
+*.swp
+.DS_Store
+node_modules
+tags
